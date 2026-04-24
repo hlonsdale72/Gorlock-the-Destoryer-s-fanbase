@@ -1,0 +1,12 @@
+img {
+    width: 800px;
+    border-color: aliceblue;
+    border-width: 10px;
+    border-style: double;
+}
+body {
+    text-align: center;
+    font-family: 'arial';
+    background: rgb(211, 113, 129);
+    color: rgb(43, 255, 0);
+}
